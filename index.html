@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Space Tap — لعبة فضاء احترافية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <header>
+      <h1>Space Tap</h1>
+      <div class="score-area">النتيجة: <span id="score">0</span></div>
+    </header>
+    <div id="ad-top">[إعلان علوي - ضع كود الإعلان هنا]</div>
+    <canvas id="gameCanvas" width="900" height="600"></canvas>
+    <div id="ad-bottom">[إعلان سفلي - ضع كود الإعلان هنا]</div>
+    <div id="ui">
+      <button id="startBtn">ابدأ اللعبة</button>
+      <div id="gameOver" class="hidden">
+        <h2>انتهت اللعبة</h2>
+        <p>النتيجة النهائية: <span id="finalScore">0</span></p>
+        <button id="restartBtn">إعادة المحاولة</button>
+      </div>
+      <div id="controls">
+        <p>انقر/المس لتطلق المفاعل. اسحب لتتحكم.</p>
+      </div>
+    </div>
+    <footer>
+      <p>مطوّر: اسمك — حقوق محفوظة © <span id="year"></span></p>
+    </footer>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
